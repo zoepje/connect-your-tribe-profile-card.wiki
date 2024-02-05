@@ -5,5 +5,8 @@
 * [Integreren](https://github.com/zoepje/connect-your-tribe-profile-card/wiki/4.-Integreren)
 * [Testen](https://github.com/zoepje/connect-your-tribe-profile-card/wiki/5.-Testen)
 
-
-
+## Definitions of done
+- [ ] Je hebt je visitekaartje gemaakt met Node
+- [ ] Je kaartje gebruikt gegevens uit de REST API op whois.fdnd.nl
+- [ ] Je kaartje is gepubliceerd via cyclic.sh
+- [ ] Het eindresultaat en iteratieve werkwijze is gedocumenteerd in de Wiki
