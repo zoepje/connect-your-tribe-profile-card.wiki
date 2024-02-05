@@ -1,4 +1,4 @@
-# [Home](https://github.com/zoepje/connect-your-tribe-profile-card/wiki)
+# [🏠 Home](https://github.com/zoepje/connect-your-tribe-profile-card/wiki)
 * [Inhoudsopgave](https://github.com/zoepje/connect-your-tribe-profile-card/wiki#inhoudsopgave)
 * [Definitions of Done](https://github.com/zoepje/connect-your-tribe-profile-card/wiki#definitions-of-done)
 
